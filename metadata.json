@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Lead Scraper",
+  "description": "An intelligent web scraper that uses Gemini with Google Search grounding to find commercial leads, structures them into a predefined format, and allows posting them to a specified webhook.",
+  "requestFramePermissions": []
+}
